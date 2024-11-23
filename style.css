@@ -62,7 +62,7 @@ a {
 }
 
 .hamburger-menu {
-  display: none; /* Hide for desktop */
+  display: none;
 }
 
 /* Banner Section */
@@ -102,4 +102,40 @@ a {
   padding: 10px 30px;
   font-size: 1rem;
   cursor: pointer;
+}
+
+/* text and photo section  */
+.text-and-photo {
+  padding-block: 3.75rem;
+}
+
+.text-and-photo .inner {
+  width: 80%;
+  margin-inline: auto;
+  display: flex;
+  gap: 4.5rem;
+}
+
+.content-box {
+  flex-basis: 70%;
+  text-align: center;
+  padding-top: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.content-box h2 {
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+}
+
+.content-box p {
+  width: 80%;
+  margin-inline: auto;
+}
+
+.photo-box img {
+  border-radius: 50%;
+  width: 250px;
+  height: 250px;
 }
