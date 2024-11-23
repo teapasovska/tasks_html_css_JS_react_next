@@ -16,6 +16,15 @@ a {
   text-decoration: none;
 }
 
+.bg {
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./starter-files 2/images/image-01.jpg") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  gap: 25%;
+}
+
 /* Navigation Bar */
 .menu {
   display: flex;
@@ -23,7 +32,7 @@ a {
   align-items: center;
   padding: 20px 50px;
   background-color: transparent;
-  position: fixed;
+
   margin-inline: auto;
   width: 100%;
   top: 0;
@@ -67,9 +76,6 @@ a {
 
 /* Banner Section */
 .banner {
-  height: 100vh;
-  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-    url("./starter-files 2/images/image-01.jpg") center/cover no-repeat;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -138,4 +144,63 @@ a {
   border-radius: 50%;
   width: 250px;
   height: 250px;
+}
+
+/* services  */
+.services {
+  padding-bottom: 3.75rem;
+  padding-top: 1.5rem;
+  background-color: #302d2d;
+}
+
+.services .inner {
+  width: 80%;
+  margin-inline: auto;
+  color: white;
+}
+
+.title {
+  text-align: center;
+}
+
+.cards-cont {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex-basis: 33.333%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card i {
+  margin-block: 1rem;
+}
+
+.card p {
+  text-align: center;
+  width: 60%;
+  font-size: small;
+}
+
+.inner p {
+  color: #868383;
+}
+
+.inner h3 {
+  padding-bottom: 1rem;
+}
+
+.inner h2 {
+  padding-bottom: 0.8rem;
+}
+
+hr {
+  width: 3rem;
+  color: #868383;
+  margin-block: 1.5rem;
+  margin-inline: auto;
 }
