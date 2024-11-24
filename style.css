@@ -31,7 +31,6 @@ a {
   align-items: center;
   padding: 20px 50px;
   background-color: transparent;
-
   margin-inline: auto;
   width: 100%;
   top: 0;
@@ -210,4 +209,68 @@ hr {
   color: #868383;
   margin-block: 1.5rem;
   margin-inline: auto;
+}
+
+/* subscribe section  */
+.subscribe {
+  padding-block: 50px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+input[type="email"] {
+  display: block;
+  margin: 0 auto 20px auto;
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="email"]:focus {
+  border: 1px solid black;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+button.btn {
+  display: block;
+  margin: 0 auto;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.btn:hover {
+  background-color: #0056b3;
+}
+
+/* footer  */
+footer {
+  text-align: center;
+  background-color: #302d2d;
+  color: #fff;
+  padding: 20px;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+footer .footer-icons {
+  margin-top: 10px;
+}
+
+footer .footer-icons i {
+  color: #fff;
+  font-size: 1.2rem;
+  margin: 0 10px;
+  cursor: pointer;
 }
