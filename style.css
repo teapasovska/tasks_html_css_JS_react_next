@@ -1,0 +1,411 @@
+* {
+  box-sizing: border-box;
+  font-family: "Ubuntu Mono", monospace;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol {
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+.greyBG {
+  background-color: rgb(246, 246, 246);
+}
+
+/* navigation */
+.wrapper90 {
+  width: 90%;
+  margin-right: auto;
+  margin-left: auto;
+}
+header {
+  background-color: white;
+  color: black;
+  padding-block: 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+}
+.mainList {
+  display: flex;
+  list-style-type: none;
+  gap: 15px;
+  margin-bottom: 0;
+}
+
+.dropdownList {
+  list-style-type: none;
+  background-color: white;
+  color: black;
+  box-shadow: 0px 1px 5px 1px rgba(50, 50, 50, 0.3);
+  text-align: center;
+  padding: 10px;
+  display: none;
+}
+
+.mainList > li:hover .dropdownList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mainList > li {
+  position: relative;
+}
+
+.dropdownListContainer {
+  padding-top: 10px;
+  position: absolute;
+}
+
+.hamburgerMenu {
+  display: none;
+}
+
+.logo {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* banner */
+.banner {
+  height: calc(100vh - 60px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.banner a {
+  padding: 15px 40px;
+  background-color: rgb(48, 47, 47);
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+  box-shadow: 0px 1px 5px 1px rgba(50, 50, 50, 0.3);
+}
+
+/* cards */
+.cardsParent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 8%;
+  padding-bottom: 8%;
+}
+.card {
+  color: white;
+  box-shadow: 0px 1px 5px 1px rgba(50, 50, 50, 0.3);
+  text-align: center;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  flex-basis: 20%;
+  margin-left: 0.8%;
+  margin-right: 0.8%;
+  border-radius: 10px;
+}
+.card p:not(:first-child) {
+  text-transform: uppercase;
+  padding: 0;
+  margin-top: 10px;
+}
+.card p:not(:last-child) {
+  font-weight: bold;
+  font-size: 40px;
+
+  margin: 0;
+}
+.red {
+  background-color: rgb(255, 84, 68);
+}
+.purple {
+  background-color: rgb(170, 45, 182);
+}
+.cyan {
+  background-color: rgb(30, 194, 164);
+}
+.blue {
+  background-color: rgb(39, 139, 224);
+}
+
+/* choose your demo  */
+.NewNav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.NewNav h2 {
+  flex-basis: 100%;
+  text-align: center;
+  font-size: 3rem;
+  text-transform: uppercase;
+  margin-top: 5%;
+}
+.navButton {
+  padding: 1% 2%;
+  margin-left: 0.5%;
+  margin-right: 0.5%;
+  font-size: 1rem;
+  border: none;
+  border-radius: 2px;
+  box-shadow: 2px 2px 2px 2px rgba(50, 50, 50, 0.3);
+  text-decoration: none;
+  color: black;
+}
+.navButton:not(:first-child):hover {
+  background-color: rgb(45, 45, 45);
+  color: white;
+}
+.active {
+  background-color: rgb(48, 47, 47);
+  color: white;
+}
+
+/* photo card  */
+.photoCardSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 5% 10% 5% 10%;
+}
+.cardPhoto {
+  flex-basis: 28%;
+  margin: 3% 2%;
+  box-shadow: 0px 1px 5px 1px rgba(50, 50, 50, 0.3);
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-align: center;
+}
+.cardPhoto:hover {
+  border: 1px solid black;
+}
+
+.cardPhoto p {
+  margin-bottom: 0;
+  padding-block: 5%;
+}
+
+/* feature  */
+.feature {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+.featureItems {
+  text-align: center;
+}
+.featureItems h2 {
+  font-size: 2rem;
+  text-transform: uppercase;
+  margin-top: 10%;
+  margin-bottom: 5%;
+}
+.featureItems p {
+  font-size: 1.2rem;
+  margin-bottom: 15%;
+}
+hr {
+  width: 8%;
+  height: 3px;
+  border-color: rgb(246, 246, 246);
+  position: absolute;
+  bottom: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1% 5% 5% 5%;
+}
+.ulListParent {
+  font-size: 1.2rem;
+  margin-right: 3%;
+  margin-left: 3%;
+  flex-basis: 30%;
+}
+.ulListParent ul li {
+  margin-top: 7%;
+  text-transform: uppercase;
+  list-style-image: url(./arrow.png);
+}
+.arrow {
+  display: inline;
+}
+/* links */
+.linksContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background-color: #464646;
+}
+.linksContainer h2 {
+  flex-basis: 100%;
+  text-align: center;
+  font-size: 2rem;
+  text-transform: uppercase;
+  color: white;
+}
+.linkIcons {
+  margin-left: 1%;
+  margin-right: 1%;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+.linkIcons i {
+  color: white;
+}
+.iconHover:hover {
+  color: rgb(48, 47, 47);
+}
+
+/* footer  */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  color: white;
+  padding-left: 2%;
+  padding-right: 2%;
+}
+
+footer div {
+  padding-block: 2%;
+}
+
+footer p {
+  margin-bottom: 0;
+  font-size: 0.8rem;
+}
+
+/* responsive for mobile  */
+@media screen and (max-width: 425px) {
+  .hamburgerMenu {
+    display: block;
+  }
+
+  .mainList {
+    display: none;
+  }
+
+  .banner {
+    padding: 15% 11%;
+    font-size: 15px;
+    text-align: center;
+  }
+  h1 {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+  .banner p {
+    font-size: 1.3rem;
+    text-align: center;
+  }
+  .cardsParent {
+    display: flex;
+    flex-direction: column;
+    padding: 10%;
+    margin-top: 10%;
+    margin-bottom: 10%;
+  }
+  .card {
+    flex-basis: 20%;
+    margin-left: 0.7%;
+    margin-right: 0.7%;
+    border-radius: 10px;
+    text-align: center;
+    min-width: 100%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+  }
+  .newNav {
+    padding: 15% 10% 1% 10%;
+  }
+  .newNav h2 {
+    font-size: 2.5rem;
+  }
+  .navButton {
+    padding: 10px 15px;
+    margin-left: 10px;
+    margin-left: 10px;
+  }
+  .navButton:last-child {
+    margin-top: 15px;
+  }
+  .photoCardSection {
+    flex-direction: column;
+    padding: 15% 10%;
+  }
+  .feature {
+    padding: 10% 7% 3% 10%;
+  }
+  .feature p {
+    text-align: justify;
+  }
+  hr {
+    bottom: 15%;
+  }
+  .ulListParent ul li {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+  }
+  .ulListParent ul li {
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  .last {
+    display: none;
+  }
+
+  .arrow {
+    padding-top: 20%;
+  }
+  .container {
+    align-items: normal;
+  }
+  .linkIcons {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  footer {
+    font-size: 0.7em;
+  }
+}
