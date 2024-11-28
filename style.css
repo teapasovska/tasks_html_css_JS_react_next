@@ -1,0 +1,201 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin-top: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+h1,
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+}
+
+/* header */
+.img-container img {
+  width: 100%;
+  padding: 0;
+  display: block;
+}
+
+h1 {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  margin-bottom: 0;
+}
+
+header form {
+  background-color: #333;
+  padding-bottom: 50px;
+  text-align: center;
+  margin: 0;
+}
+
+.search-form {
+  margin: 0 auto;
+}
+
+.search-form input {
+  border-radius: 5px;
+  border: hidden;
+  padding: 8px;
+  margin-bottom: 5px;
+  width: 200px;
+}
+
+.search-form button {
+  display: block;
+  margin: 0 auto;
+  width: 200px;
+  color: #fff;
+  background-color: #c8c0c0c7;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 8px;
+  border: hidden;
+  transition: background-color 0.3s ease-in;
+}
+
+.search-form button:hover {
+  background-color: #4b4a4a;
+}
+
+/* details */
+.container {
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+.container p:first-child {
+  font-size: 30px;
+  padding: 20px;
+  margin-bottom: 0;
+}
+
+.container p:last-child {
+  margin-bottom: 40px;
+}
+
+.container div {
+  text-align: center;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.icons button {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border: hidden;
+  background-color: transparent;
+  color: #333;
+  text-decoration: none;
+  font-size: 20px;
+  transition: color 0.3s ease-in;
+}
+
+.icons button:hover {
+  color: #caca0b;
+  background-color: transparent;
+}
+
+.icons button:not(:last-child) {
+  margin-right: 30px;
+}
+
+.icons + p {
+  margin-top: 20px;
+}
+
+.container ol li {
+  text-transform: capitalize;
+}
+
+/* posts */
+.bgcolor-grey {
+  background-color: #f1f0f0;
+  overflow: hidden;
+}
+
+.wrapper-80 {
+  max-width: 80%;
+  margin: 40px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.post h3 a {
+  color: #caca0b;
+}
+
+.post-below {
+  margin-top: 20px;
+  border-top: 1px solid #c0bebe;
+  padding-top: 20px;
+}
+
+section p {
+  font-size: 18px;
+}
+
+.subtitle {
+  color: #999;
+  font-size: 12px;
+}
+
+.btn {
+  color: #fff;
+  background-color: #333;
+  text-decoration: none;
+  font-size: 12px;
+  border-radius: 5px;
+  padding: 10px;
+  border: hidden;
+  display: inline-block;
+  transition: background-color 0.3s ease-in;
+}
+
+.btn:hover {
+  background-color: #4b4a4a;
+}
+
+/* footer */
+.social-icons {
+  text-align: center;
+}
+
+.social-icons > a {
+  text-decoration: none;
+  color: #caca0b;
+}
+
+.social-icons a:not(:last-child) {
+  margin-right: 20px;
+}
+
+footer p {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+footer {
+  padding: 20px;
+}
