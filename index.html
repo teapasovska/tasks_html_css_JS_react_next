@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FitLife Fitness</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Banner -->
+    <header>
+      <div class="center">
+        <h1>Welcome to FitLife Fitness</h1>
+        <p>
+          Your journey to a healthier lifestyle begins here. Join us for
+          exciting workouts and personalized fitness plans.
+        </p>
+        <a href="#classes"><button>Explore Classes</button></a>
+      </div>
+    </header>
+
+    <!-- About -->
+    <section class="section">
+      <div class="container">
+        <h2 class="capitalize">about us</h2>
+        <p>
+          FitLife Fitness is commited to helping you achieve your fitness goals.
+          Our experienced trainers and state-of-the-art facilities ensure a
+          positive and motivating environment for all fitness levels.
+        </p>
+        <p>
+          Discover a wide range of fitness programs tailored to meet your
+          specific needs, including strength training, cardio, yoga, and more.
+        </p>
+      </div>
+    </section>
+
+    <!-- Classes -->
+    <section id="classes" class="section bgColorGrey">
+      <div class="container">
+        <h2>our classes</h2>
+        <div class="packages-parent">
+          <article class="package-item marginBottom">
+            <a class="package-item-inner" href="#">
+              <div class="img-box">
+                <img src="./images/cardio.jpg" alt="Cardio Blast" />
+                <span class="discount">20%</span>
+              </div>
+              <div class="content-box">
+                <h3>cardio blast</h3>
+                <p>
+                  A high-intensity cardio workout to boost your endurance and
+                  burn calories. Join us for a heart-pumping session that will
+                  leave you energized!
+                </p>
+              </div>
+            </a>
+          </article>
+          <article class="package-item">
+            <a class="package-item-inner marginBottom" href="#">
+              <div class="img-box">
+                <img src="./images/yoga.jpg" alt="Yoga Fusion" />
+                <span class="discount">10%</span>
+              </div>
+              <div class="content-box">
+                <h3>yoga fusion</h3>
+                <p>
+                  Experience the perfect blend of traditional yoga and modern
+                  fitness. Improve flexibility, balance, and inner strength with
+                  our Yoga Fusion classes.
+                </p>
+              </div>
+            </a>
+          </article>
+          <article class="package-item">
+            <a class="package-item-inner" href="#">
+              <div class="img-box">
+                <img src="./images/strength.jpg" alt="Strength Training" />
+                <span class="discount">20%</span>
+              </div>
+              <div class="content-box">
+                <h3>strength training</h3>
+                <p>
+                  Build lean muscle and increase your strength with our
+                  effective strength training classes. Suitable for all fitness
+                  levels, our trainers will guide you through proper techniques
+                  for maximum results.
+                </p>
+              </div>
+            </a>
+          </article>
+          <article class="package-item">
+            <a class="package-item-inner" href="#">
+              <div class="img-box">
+                <img src="./images/hit.jpg" alt="HIIT Revolution" />
+                <span class="discount">15%</span>
+              </div>
+              <div class="content-box">
+                <h3>HIIT Revolution</h3>
+                <p>
+                  Revolutionize your fitness routine with High-Intensity
+                  Interval Training (HIIT). Burn calories and boost metabolism
+                  in our dynamic and challenging HIIT Revolution classes.
+                </p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule -->
+    <section class="section">
+      <div class="container">
+        <h2>class schedule</h2>
+        <p>
+          Check out our weekly class schedule and plan your workouts. We offer
+          flexible timings to accommodate your busy lifestyle.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Class</th>
+              <th>Day</th>
+              <th>Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cardio Blast</td>
+              <td>Monday, Wednesday, Friday</td>
+              <td>6:00 PM - 7:00 PM</td>
+            </tr>
+            <tr>
+              <td>Strength Training</td>
+              <td>Tuesday, Thursday</td>
+              <td>5:30 PM - 6:30 PM</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section class="section bgColorGrey">
+      <div class="container">
+        <h2>contact us</h2>
+        <p>Have questions or want to get in touch? Reach out to us!</p>
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" />
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" />
+          <label for="message">Message:</label>
+          <textarea name="message" id="message" rows="5" cols="20"></textarea>
+          <input type="submit" value="Send Message" />
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy FitLife Fitness. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
