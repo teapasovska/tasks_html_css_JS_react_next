@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservation</title>
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.4.1/css/all.css"
+      integrity="sha384-5sAR7xN1Nv6T6+dT2mhtzEpVJvfS3NScPQTrOxhwjIuvcA67KV2R5Jz6kr4abQsz"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="index.html"><i class="fas fa-arrow-left"></i>Back to Homepage</a>
+    </header>
+    <section>
+      <center>
+        <h1>
+          <b><u>Contact Us/Make a Reservation</u></b>
+        </h1>
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required /><br /><br />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required /><br /><br />
+
+          <label for="phone">Phone:</label>
+          <input type="tel" id="phone" name="phone" required /><br /><br />
+
+          <label for="date">Date:</label>
+          <input type="date" id="date" name="date" required /><br /><br />
+
+          <label for="time">Time:</label>
+          <input type="time" id="time" name="time" required /><br /><br />
+
+          <label for="people">Number of People:</label>
+          <input
+            type="number"
+            id="people"
+            name="people"
+            required
+            min="1"
+          /><br /><br />
+
+          <label>Seating Preference:</label>
+          <input
+            type="radio"
+            name="seating"
+            value="indoor"
+            id="indoor"
+            required
+          />
+          <label for="indoor">Indoor</label>
+          <input
+            type="radio"
+            name="seating"
+            value="outdoor"
+            id="outdoor"
+            required
+          />
+          <label for="outdoor">Outdoor</label><br /><br />
+
+          <label for="special">Special Requests:</label>
+          <input type="checkbox" name="special" value="vegetarian" />
+          Vegetarian Options
+          <input type="checkbox" name="special" value="allergy" />
+          Allergy Friendly
+          <input type="checkbox" name="special" value="window" />
+          Window Seat
+          <input type="checkbox" name="special" value="highchair" />
+          Need a Highchair
+          <input type="checkbox" name="special" value="celebration" />
+          Celebrating a Special Occasion<br /><br />
+
+          <label for="notes">Additional Notes:</label><br />
+          <textarea id="notes" name="notes" rows="4" cols="50"></textarea
+          ><br /><br />
+
+          <input
+            type="submit"
+            value="Submit Reservation"
+          /><br /><br /><br /><br />
+        </form>
+      </center>
+    </section>
+    <footer>
+      <center>
+        <p>
+          Follow us on
+          <a href="https://www.instagram.com" target="_blank">Instagram</a>!
+        </p>
+        <p>
+          <i class="far fa-copyright"></i> 2024 The Urban Garden Restaurant. All
+          rights reserved.
+        </p>
+      </center>
+    </footer>
+  </body>
+</html>
