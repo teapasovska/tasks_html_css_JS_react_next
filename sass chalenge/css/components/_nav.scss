@@ -1,0 +1,95 @@
+@use "../abstracts/variables" as var;
+@use "../abstracts/mixins";
+@use "sass:math";
+
+.wrapper {
+  @extend %wrap;
+  align-items: center;
+
+  @media screen and (max-width: var.$breakpoint-tablet) {
+    padding: var.$gutter-base * 0.4;
+  }
+}
+
+.nav-section {
+  width: 25%;
+  position: fixed;
+  left: 0%;
+  top: 0%;
+  bottom: 0%;
+  background-color: var.$text-color-primary;
+  font-size: var.$font-size-medium;
+  background-color: var.$background-color-base;
+  color: var.$text-color-secondary;
+
+  @media screen and (max-width: var.$breakpoint-tablet) {
+    width: 100%;
+
+    position: static;
+    align-items: center;
+    background-color: var.$text-color-primary;
+  }
+
+  .logo {
+    @extend %section;
+  }
+
+  .navigator {
+    @media screen and (max-width: var.$breakpoint-tablet) {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+
+  a {
+    text-decoration: none;
+    color: var.$text-color-secondary;
+  }
+
+  .footer {
+    position: absolute;
+    bottom: 5%;
+    font-size: var.$font-size-base;
+    @media screen and (max-width: var.$breakpoint-tablet) {
+      display: none;
+    }
+
+    a {
+      font-weight: var.$font-weight-bold;
+      color: var.$text-color-base;
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  ul {
+    list-style-type: none;
+    padding-left: 0;
+    @extend %section;
+
+    @media screen and (max-width: var.$breakpoint-tablet) {
+      display: none;
+    }
+
+    li {
+      &:hover {
+        text-decoration: underline;
+      }
+      &:not(:last-child) {
+        margin-bottom: var.$gutter-base * 0.5;
+      }
+    }
+  }
+
+  .hamburger-menu {
+    display: none;
+    border: 1px solid rgb(184, 182, 182);
+    padding: 5px 10px;
+
+    @media screen and (max-width: var.$breakpoint-tablet) {
+      display: block;
+    }
+  }
+}

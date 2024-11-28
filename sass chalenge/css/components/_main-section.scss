@@ -1,0 +1,52 @@
+@use "../abstracts/variables" as var;
+@use "../abstracts/mixins";
+@use "sass:math";
+
+.main-section {
+  .flex {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  @media (max-width: var.$breakpoint-mobile) {
+    flex-direction: column;
+  }
+}
+img {
+  &:not(:first-child) {
+    width: 100%;
+    position: relative;
+    opacity: 1;
+    transition: 0.5s;
+    &:hover {
+      opacity: 0;
+    }
+  }
+}
+
+.flex-item {
+  width: 33.333%;
+  position: relative;
+  @media screen and (max-width: var.$breakpoint-tablet) {
+    width: 50%;
+  }
+  @media (max-width: var.$breakpoint-mobile) {
+    width: 100%;
+  }
+}
+.hover-effect {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var.$text-color-secondary;
+  text-align: center;
+  font-size: var.$font-size-medium;
+  border-top: 1px solid var.$text-color-secondary;
+  border-bottom: 1px solid var.$text-color-secondary;
+  width: 80%;
+  padding-top: var.$gutter-base * 0.5;
+  padding-bottom: var.$gutter-base * 0.5;
+  &:hover {
+    opacity: 1;
+  }
+}
