@@ -1,0 +1,33 @@
+.carousel-indicators button {
+  width: 14px;
+  height: 14px;
+  margin: 0 5px;
+  border: 2px solid white !important;
+  outline-color: white !important;
+  border-radius: 3px;
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+
+.carousel-indicators .active {
+  background-color: white;
+  border-color: white;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: none;
+  box-shadow: none;
+}
+
+.carousel-item img {
+  height: calc(100vh - 56px);
+}
+.carousel-caption {
+  top: 50% !important;
+  left: 50% !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: translate(-50%, -50%) !important;
+  width: 70%;
+}
