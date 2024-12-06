@@ -31,3 +31,9 @@
   transform: translate(-50%, -50%) !important;
   width: 70%;
 }
+
+.first-paralax {
+  background-image: url(./Images/lights.jpg);
+  background-attachment: fixed;
+  height: 10rem;
+}
