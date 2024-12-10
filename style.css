@@ -30,7 +30,7 @@
 }
 
 .carousel-item img {
-  height: calc(100vh - 56px);
+  height: calc(70vh - 56px);
 }
 .carousel-caption {
   top: 50% !important;
@@ -66,4 +66,21 @@ iframe {
 }
 .cursor-pointer {
   cursor: pointer;
+}
+
+.banner {
+  background-image: url(./Images/image1.jpg);
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+  height: calc(60vh - 56px);
+  position: relative;
+}
+
+.banner-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
 }
