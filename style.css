@@ -11,6 +11,10 @@
   }
 }
 
+.bg-grey {
+  background-color: #363636;
+}
+
 .carousel-indicators button {
   width: 14px;
   height: 14px;
@@ -95,4 +99,9 @@ iframe {
 .staff img {
   border-radius: 50%;
   max-width: 100%;
+}
+
+.services i {
+  font-size: 2rem !important;
+  font-weight: bold;
 }
