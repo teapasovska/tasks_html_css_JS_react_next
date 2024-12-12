@@ -96,3 +96,28 @@ iframe {
   font-size: 2rem !important;
   font-weight: bold;
 }
+.customphoto {
+  width: 48%;
+
+  @media (max-width: 992px) {
+    width: 70%;
+  }
+
+  @media (max-width: 768px) {
+    width: 85%;
+  }
+}
+.customPositions {
+  position: absolute;
+  top: 55%;
+  right: 3%;
+
+  @media (max-width: 992px) {
+    right: 1%;
+  }
+
+  @media (max-width: 768px) {
+    top: 56%;
+    right: 0;
+  }
+}
