@@ -22,15 +22,19 @@ b. Otherwise, create a paragraph with JavaScript and attach to this paragraph th
       const year = +prompt("Please enter a year:");
       const result = document.createElement("p");
 
-      const isLeapYear =
-        (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
-
-      if (isLeapYear) {
-        result.textContent = "The year is a leap year.";
-        result.style.color = "green";
+      if (isNaN(year) || !Number.isInteger(year)) {
+        result.textContent = "Invalid input! Please enter a valid number.";
       } else {
-        result.textContent = "The year is not a leap year.";
-        result.style.color = "red";
+        const isLeapYear =
+          (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
+
+        if (isLeapYear) {
+          result.textContent = "The year is a leap year.";
+          result.style.color = "green";
+        } else {
+          result.textContent = "The year is not a leap year.";
+          result.style.color = "red";
+        }
       }
 
       document.body.appendChild(result);
