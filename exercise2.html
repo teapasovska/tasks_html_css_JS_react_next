@@ -6,6 +6,34 @@
     <title>Document</title>
   </head>
   <body>
-    <script></script>
+    <div id="password"></div>
+    <p id="message"></p>
+
+    <script>
+      // Exercise 02: Password Checker
+      // Prompt the user to enter a password for validation. Add a div to HTML with id=
+      // ’password’ which will display the password entered. Add another separate paragraph in HTML with
+      // id=’message’ which will display the error or valid message after password checks. If the
+      // password is less than 8 characters long, show an error message to the user. If the
+      // password does not contain a number or does not contain an uppercase letter, show an
+      // error message. Otherwise, show the user the message ‘Your password is valid!’
+
+      const password = prompt("Please enter a password:");
+      const passwordDiv = document.getElementById("password");
+      passwordDiv.innerText = `Password entered: ${password}`;
+      const messageParagraph = document.getElementById("message");
+
+      if (password.length < 8) {
+        messageParagraph.innerText = "Password must be at least 8 characters";
+      } else if (!/[0-9]/.test(password)) {
+        messageParagraph.innerText =
+          "Password must contain at least one number";
+      } else if (!/[A-Z]/.test(password)) {
+        messageParagraph.innerText =
+          "Password must contain at least one uppercase letter";
+      } else {
+        messageParagraph.innerText = "Your password is valid!";
+      }
+    </script>
   </body>
 </html>
