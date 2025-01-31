@@ -14,3 +14,9 @@ function isValidIPv4(input) {
 console.log(isValidIPv4("172.16.254.1"));
 console.log(isValidIPv4("172.316.254.1"));
 console.log(isValidIPv4(".254.255.1"));
+
+//user input
+const userInput = prompt("Enter an IPv4 address:");
+if (userInput !== null) {
+  console.log(`The adress is valid? => ${isValidIPv4(userInput)}`);
+}
