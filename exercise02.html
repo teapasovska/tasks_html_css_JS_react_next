@@ -10,36 +10,37 @@
 Implement a queue using an array. Create function enqueue(item) to add an item to the
 queue (use push()) and also create function dequeue() to remove the first item from the
 queue (use shift()). Test the queue by adding and removing items. -->
+
+    <script>
+      const queue = [];
+
+      const enqueue = (item) => {
+        console.log(`Enqueue: ${item}`);
+        queue.push(item);
+      };
+
+      const dequeue = () => {
+        const removedItem = queue.shift();
+        console.log(`Dequeue: ${removedItem}`);
+        return removedItem;
+      };
+
+      enqueue(5);
+      enqueue("t");
+      enqueue(34);
+      console.log("Queue after enqueues:", queue);
+
+      console.log("Dequeued:", dequeue());
+
+      console.log("Queue after first dequeue:", queue);
+
+      enqueue("bla");
+      enqueue(2);
+      console.log("Queue after new enqueues:", queue);
+
+      console.log("Dequeued:", dequeue());
+
+      console.log("Final Queue:", queue);
+    </script>
   </body>
-  <script>
-    const queue = [];
-
-    const enqueue = (item) => {
-      console.log(`Enqueue: ${item}`);
-      queue.push(item);
-    };
-
-    const dequeue = () => {
-      const removedItem = queue.shift();
-      console.log(`Dequeue: ${removedItem}`);
-      return removedItem;
-    };
-
-    enqueue(5);
-    enqueue("t");
-    enqueue(34);
-    console.log("Queue after enqueues:", queue);
-
-    console.log("Dequeued:", dequeue());
-
-    console.log("Queue after first dequeue:", queue);
-
-    enqueue("bla");
-    enqueue(2);
-    console.log("Queue after new enqueues:", queue);
-
-    console.log("Dequeued:", dequeue());
-
-    console.log("Final Queue:", queue);
-  </script>
 </html>

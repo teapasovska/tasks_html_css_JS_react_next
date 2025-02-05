@@ -5,5 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
   </head>
-  <body></body>
+  <body>
+    <!-- Exercise 03
+Create a JavaScript program that iterates in an array of different numbers and checks if
+the number is prime or not. Print on the console an array with the result of these checks.
+Create a function that iterates through the array of numbers and another function that
+checks if the number is prime or not. Remember, a prime number is a number greater than
+1 that can only be divided (without a remainder) by 1 and itself.
+Example: const numbers =[2, 3, 4, 5, 6, 7 , 8, 9, 10];
+Result: [true, true, false, true, false, true, false, false, false]; -->
+    <script>
+      const isPrime = (n) => {
+        if (n < 2) return false;
+        for (let i = 2; i <= Math.sqrt(n); i++) {
+          if (n % i === 0) return false;
+        }
+        return true;
+      };
+
+      const checkArray = (array) => array.map(isPrime);
+
+      const numbers1 = [2, 3, 4, 5, 6, 7, 8, 9, 10];
+      const result1 = checkArray(numbers1);
+
+      const numbers2 = [20, 32, 44, 57, 61, 79, 85, 93, 104];
+      const result2 = checkArray(numbers2);
+
+      const numbers3 = [12, 53, 24, 85, 76, 37, 18, 89, 113];
+      const result3 = checkArray(numbers3);
+
+      console.log(result1);
+      console.log(result2);
+      console.log(result3);
+    </script>
+  </body>
 </html>
