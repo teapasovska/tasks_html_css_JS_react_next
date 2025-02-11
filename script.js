@@ -43,3 +43,5 @@ function updateButtons() {
   previousBtn.disabled = currentIndex === 0;
   nextBtn.disabled = currentIndex === images.length - 1;
 }
+
+updateButtons();
