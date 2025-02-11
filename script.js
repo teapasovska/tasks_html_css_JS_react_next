@@ -1,6 +1,39 @@
 const images = [
-  'img/image1.jpg',
-  'img/image2.jpg',
-  'img/image3.jpg',
-  'img/image4.jpg',
+  "img/image1.jpg",
+  "img/image2.jpg",
+  "img/image3.jpg",
+  "img/image4.jpg",
 ];
+
+let currentIndex = 0;
+const imageDisplay = document.querySelector("#imageDisplay");
+const previousBtn = document.querySelector("#previousBtn");
+const nextBtn = document.querySelector("#nextBtn");
+
+function fixImageSize() {
+  const maxWidth = window.innerWidth * 0.8;
+  const maxHeight = 500;
+  imageDisplay.style.width = `${Math.min(maxWidth, 800)}px`;
+  imageDisplay.style.height = "auto";
+  imageDisplay.style.display = "block";
+  imageDisplay.style.margin = "0 auto";
+}
+fixImageSize();
+
+function updateImage() {
+  imageDisplay.src = images[currentIndex];
+}
+
+nextBtn.addEventListener("click", () => {
+  if (currentIndex < images.length - 1) {
+    currentIndex++;
+    updateImage();
+  }
+});
+
+previousBtn.addEventListener("click", () => {
+  if (currentIndex > 0) {
+    currentIndex--;
+    updateImage();
+  }
+});
