@@ -45,3 +45,15 @@ function updateButtons() {
 }
 
 updateButtons();
+
+function keyPress(event) {
+  if (event.key === "ArrowRight" && currentIndex < images.length - 1) {
+    currentIndex++;
+    updateImage();
+  } else if (event.key === "ArrowLeft" && currentIndex > 0) {
+    currentIndex--;
+    updateImage();
+  }
+}
+
+document.addEventListener("keydown", keyPress);
