@@ -55,12 +55,52 @@ function searchWeather() {
     return;
   }
 
+  document.querySelector("#weatherDisplay").innerHTML = "";
+
   displayCurrentWeather(cityInput);
+  displayForecast(cityInput);
 }
 
-function fetchForecast(city) {}
+// Exercise 02: Fetch and display 5-day forecast
 
-function displayForecast(data) {}
+function fetchForecast(city) {
+  console.log(`Fetching forecast for: ${city}`);
+  const weather = fetchWeather(city);
+  if (!weather) {
+    return null;
+  }
+  let forecast = [];
+  for (let i = 0; i < 5; i++) {
+    forecast.push({
+      day: i + 1,
+      temperature: weather.temperature + (i + 1),
+    });
+  }
+  console.log(` Forecast for ${city}:`, forecast);
+  return forecast;
+}
+
+function displayForecast(data) {
+  console.log(`Displaying forecast for: ${data}`);
+  const forecastDisplay = document.querySelector("#weatherDisplay");
+  const forecast = fetchForecast(data);
+
+  if (!forecast) {
+    alert("City not found for forecast.");
+    return;
+  }
+
+  let forecastHTML = `<h3>5-Day Forecast for ${data}</h3>`;
+
+  forecast.forEach((day) => {
+    forecastHTML += `
+      <p>Day ${day.day}: Temperature: ${day.temperature}°C</p>  
+    `;
+  });
+
+  forecastDisplay.innerHTML += forecastHTML;
+  console.log(`Forecast displayed for ${data}`);
+}
 
 // Exercise 03: Save recent searches to local storage
 function saveRecentSearch(city) {}
