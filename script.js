@@ -21,15 +21,46 @@ const weatherData = [
   { city: "Shanghai", temperature: 19, humidity: 80, windSpeed: 6 },
 ];
 
-function fetchWeather(city) {}
+// Exercise 01: Display current weather
 
-function displayCurrentWeather(data) {}
+function fetchWeather(city) {
+  return weatherData.find(
+    (weather) => weather.city.toLowerCase() === city.toLowerCase()
+  );
+}
+
+function displayCurrentWeather(data) {
+  const weatherDisplay = document.querySelector("#weatherDisplay");
+  const weather = fetchWeather(data);
+
+  if (weather) {
+    weatherDisplay.innerHTML = `
+      <h3>Current Weather for ${weather.city}</h3>
+      <p>Temperature: ${weather.temperature}°C</p>
+      <p>Humidity: ${weather.humidity}%</p>
+      <p>Wind Speed: ${weather.windSpeed} m/s</p>
+    `;
+  } else {
+    alert("Please try again. Cannot find the city");
+  }
+}
+
+function searchWeather() {
+  const cityInput = document.querySelector("#cityName").value.trim();
+
+  console.log("User searched for:", cityInput);
+
+  if (!cityInput) {
+    alert("Please enter a city name");
+    return;
+  }
+
+  displayCurrentWeather(cityInput);
+}
 
 function fetchForecast(city) {}
 
 function displayForecast(data) {}
-
-function searchWeather() {}
 
 // Exercise 03: Save recent searches to local storage
 function saveRecentSearch(city) {}
