@@ -55,10 +55,13 @@ function searchWeather() {
     return;
   }
 
+  // localStorage.removeItem("recentSearches");
+
   document.querySelector("#weatherDisplay").innerHTML = "";
 
   displayCurrentWeather(cityInput);
   displayForecast(cityInput);
+  saveRecentSearch(cityInput);
 }
 
 // Exercise 02: Fetch and display 5-day forecast
@@ -103,5 +106,64 @@ function displayForecast(data) {
 }
 
 // Exercise 03: Save recent searches to local storage
-function saveRecentSearch(city) {}
-function displayRecentSearches() {}
+function saveRecentSearch(city) {
+  console.log("Saving search:", city);
+
+  let recentSearches = localStorage.getItem("recentSearches");
+
+  if (!recentSearches) {
+    recentSearches = city;
+  } else {
+    let searchesArray = recentSearches.split(",");
+
+    if (!searchesArray.includes(city)) {
+      searchesArray.push(city);
+    }
+
+    recentSearches = searchesArray.join(",");
+  }
+
+  localStorage.setItem("recentSearches", recentSearches);
+  console.log("Updated recent searches:", recentSearches);
+
+  displayRecentSearches();
+}
+
+function displayRecentSearches() {
+  console.log("Displaying recent searches...");
+
+  let historyContainer = document.getElementById("recentSearches");
+
+  if (!historyContainer) {
+    historyContainer = document.createElement("div");
+    historyContainer.id = "recentSearches";
+    historyContainer.classList.add("card", "p-3", "shadow-sm", "mt-3");
+    document.body.appendChild(historyContainer);
+  }
+
+  historyContainer.innerHTML = "";
+
+  let recentSearches = localStorage.getItem("recentSearches");
+  if (!recentSearches) return;
+
+  let searchesArray = recentSearches.split(",");
+
+  let searchList = "<ul>";
+  searchesArray.forEach((city) => {
+    searchList += `<li class="list-group-item border search-item">${city}</li>`;
+  });
+  searchList += "</ul>";
+
+  historyContainer.innerHTML = searchList;
+
+  document.querySelectorAll(".search-item").forEach((item) => {
+    item.addEventListener("click", function () {
+      document.querySelector("#cityName").value = this.textContent;
+      searchWeather();
+    });
+  });
+}
+
+window.onload = function () {
+  displayRecentSearches();
+};
