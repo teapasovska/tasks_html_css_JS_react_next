@@ -167,4 +167,7 @@ function displayRecentSearches() {
 
 window.onload = function () {
   displayRecentSearches();
+  document
+    .getElementById("searchButton")
+    .addEventListener("click", searchWeather);
 };
