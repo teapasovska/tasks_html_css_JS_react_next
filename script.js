@@ -148,14 +148,15 @@ function displayRecentSearches() {
 
   let searchesArray = recentSearches.split(",");
 
-  let searchList = "<ul>";
+  let searchList = "<ul class='list-group'>";
   searchesArray.forEach((city) => {
-    searchList += `<li class="list-group-item border search-item">${city}</li>`;
+    searchList += `<li class="list-group-item list-group-item-action search-item" style="cursor: pointer;">${city}</li>`;
   });
   searchList += "</ul>";
 
   historyContainer.innerHTML = searchList;
 
+  //Exercise 04: Add click event to search items
   document.querySelectorAll(".search-item").forEach((item) => {
     item.addEventListener("click", function () {
       document.querySelector("#cityName").value = this.textContent;
