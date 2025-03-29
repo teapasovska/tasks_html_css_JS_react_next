@@ -55,6 +55,22 @@ function handleAddTask() {
   const li = document.createElement("li");
   li.classList.add("list-group-item");
   li.textContent = `${task.date} at ${task.time}: ${task.description}`;
+
+  const removeButton = document.createElement("button");
+  removeButton.textContent = "Remove";
+  removeButton.classList.add(
+    "btn",
+    "btn-danger",
+    "btn-sm",
+    "float-right",
+    "ml-2"
+  );
+  li.appendChild(removeButton);
+
+  removeButton.addEventListener("click", () => {
+    li.remove();
+  });
+
   taskList.appendChild(li);
 
   taskDescription.value = "";
