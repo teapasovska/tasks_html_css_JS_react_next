@@ -56,6 +56,17 @@ function handleAddTask() {
   li.classList.add("list-group-item");
   li.textContent = `${task.date} at ${task.time}: ${task.description}`;
 
+  const taskDateObj = new Date(task.date);
+  const todayDateObj = new Date();
+
+  if (
+    taskDateObj.getFullYear() === todayDateObj.getFullYear() &&
+    taskDateObj.getMonth() === todayDateObj.getMonth() &&
+    taskDateObj.getDate() === todayDateObj.getDate()
+  ) {
+    li.classList.add("highlight-current-date");
+  }
+
   const removeButton = document.createElement("button");
   removeButton.textContent = "Remove";
   removeButton.classList.add(
