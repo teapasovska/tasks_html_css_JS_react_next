@@ -6,6 +6,7 @@ const selectInput = document.getElementById("category");
 const tableOfExpense = document.getElementById("expensesList");
 
 let arrOfExpenses = [];
+let editId = null;
 
 class Expense {
   constructor(desc, amount, date, category) {
@@ -45,6 +46,20 @@ function renderExpenses(expenses) {
       }
     });
 
+    const editBtn = document.createElement("button");
+    editBtn.textContent = "Edit";
+    editBtn.className = "btn btn-info btn-sm";
+
+    editBtn.addEventListener("click", () => {
+      descInput.value = expense.desc;
+      amountInput.value = expense.amount;
+      dateInput.value = expense.date;
+      selectInput.value = expense.category;
+      editId = expense.id;
+    });
+
+    tdActions.appendChild(editBtn);
+
     tdActions.appendChild(deleteBtn);
 
     tr.append(tdDesc, tdAmount, tdDate, tdCategory, tdActions);
@@ -59,8 +74,17 @@ function addExpense() {
   const category = selectInput.value;
 
   if (desc && amount && date && category) {
-    const newExpense = new Expense(desc, amount, date, category);
-    arrOfExpenses.push(newExpense);
+    if (editId) {
+      const expense = arrOfExpenses.find((item) => item.id === editId);
+      expense.desc = desc;
+      expense.amount = amount;
+      expense.date = date;
+      expense.category = category;
+      editId = null;
+    } else {
+      const newExpense = new Expense(desc, amount, date, category);
+      arrOfExpenses.push(newExpense);
+    }
     renderExpenses(arrOfExpenses);
 
     descInput.value = "";
