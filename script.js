@@ -31,7 +31,21 @@ function renderExpenses(expenses) {
     const tdCategory = document.createElement("td");
     tdCategory.textContent = expense.category;
     const tdActions = document.createElement("td");
-    tdActions.textContent = "-"; //needs to be updated with delete and edit buttons
+    const deleteBtn = document.createElement("button");
+    deleteBtn.textContent = "Delete";
+    deleteBtn.className = "btn btn-danger btn-sm";
+
+    deleteBtn.addEventListener("click", () => {
+      const confirmed = confirm(
+        "Are you sure you want to delete this expense?"
+      );
+      if (confirmed) {
+        arrOfExpenses = arrOfExpenses.filter((item) => item.id !== expense.id);
+        renderExpenses(arrOfExpenses);
+      }
+    });
+
+    tdActions.appendChild(deleteBtn);
 
     tr.append(tdDesc, tdAmount, tdDate, tdCategory, tdActions);
     tableOfExpense.appendChild(tr);
