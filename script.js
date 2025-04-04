@@ -97,3 +97,17 @@ function addExpense() {
 }
 
 submitExpense.addEventListener("click", addExpense);
+
+function sortExpenses(field, direction) {
+  const sortedExpenses = [...arrOfExpenses];
+
+  sortedExpenses.sort(function (a, b) {
+    if (direction === "asc") {
+      return a[field] - b[field];
+    } else {
+      return b[field] - a[field];
+    }
+  });
+
+  renderExpenses(sortedExpenses);
+}
