@@ -42,6 +42,7 @@ function renderExpenses(expenses) {
       );
       if (confirmed) {
         arrOfExpenses = arrOfExpenses.filter((item) => item.id !== expense.id);
+        saveToLocalStorage();
         renderExpenses(arrOfExpenses);
       }
     });
@@ -67,6 +68,10 @@ function renderExpenses(expenses) {
   });
 }
 
+function saveToLocalStorage() {
+  localStorage.setItem("expenses", JSON.stringify(arrOfExpenses));
+}
+
 function addExpense() {
   const desc = descInput.value.trim();
   const amount = amountInput.value.trim();
@@ -85,6 +90,7 @@ function addExpense() {
       const newExpense = new Expense(desc, amount, date, category);
       arrOfExpenses.push(newExpense);
     }
+    saveToLocalStorage();
     renderExpenses(arrOfExpenses);
 
     descInput.value = "";
@@ -111,3 +117,12 @@ function sortExpenses(field, direction) {
 
   renderExpenses(sortedExpenses);
 }
+
+window.addEventListener("load", () => {
+  const savedExpenses = localStorage.getItem("expenses");
+
+  if (savedExpenses) {
+    arrOfExpenses = JSON.parse(savedExpenses);
+    renderExpenses(arrOfExpenses);
+  }
+});
