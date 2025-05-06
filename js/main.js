@@ -1,4 +1,8 @@
 const cardContainer = document.querySelector(".cardWrapper");
+const maleFilter = document.getElementById("male");
+const femaleFilter = document.getElementById("female");
+const showAll = document.getElementById("showAll");
+
 let allBikes = [];
 
 const fetchBikes = async () => {
@@ -48,3 +52,17 @@ function renderCards(data) {
 }
 
 window.addEventListener("DOMContentLoaded", fetchBikes);
+
+maleFilter.addEventListener("click", () => {
+  const filtered = allBikes.filter((bike) => bike.gender === "MALE");
+  renderCards(filtered);
+});
+
+femaleFilter.addEventListener("click", () => {
+  const filtered = allBikes.filter((bike) => bike.gender === "FEMALE");
+  renderCards(filtered);
+});
+
+showAll.addEventListener("click", () => {
+  renderCards(allBikes);
+});
