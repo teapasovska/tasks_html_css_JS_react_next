@@ -1,7 +1,111 @@
 body {
-	background-color: #e7e7e7;
+  background-color: #e7e7e7;
+  margin: 0;
+  font-family: "Ubuntu", sans-serif;
 }
 
 /*use color:orange for the orange color*/
 /*use background-color: #d3d3d3; color: #5c5c5c; for the badges*/
 /*use color:grey for the social-share icons on hover*/
+
+.wrapper {
+  width: 85%;
+  margin: 0 auto;
+  background-color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  background-color: white;
+}
+
+.logo {
+  width: 10rem;
+}
+
+.ul-list {
+  display: flex;
+  list-style: none;
+  padding: 0;
+}
+
+.ul-list li {
+  font-size: 1.5rem;
+  margin-right: 1.3rem;
+}
+
+.search-shop {
+  display: flex;
+  align-items: center;
+}
+
+.fa-search,
+.fa-shopping-bag {
+  font-size: 1.5rem;
+  margin-right: 1rem;
+}
+
+.webName {
+  padding: 1.5rem;
+  background: white;
+  border-top: 1px solid lightgray;
+  border-bottom: 1px solid lightgray;
+}
+
+.webName h1 {
+  font-size: 4rem;
+  margin: 0;
+}
+
+.mainContainer {
+  display: flex;
+  margin-top: 3rem;
+}
+
+.navContainer {
+  flex-basis: 30%;
+  padding: 1rem;
+}
+
+.cardWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  flex-basis: 70%;
+  background-color: white;
+  gap: 1rem;
+}
+
+.card-parent {
+  width: 30%;
+}
+
+.card-inner {
+  background-color: orange;
+  border: 2px solid lightgray;
+}
+
+.card-inner:hover {
+  border-color: orange;
+}
+
+.bikeImg {
+  width: 100%;
+  height: auto;
+}
+
+.cardInnerDiv {
+  padding: 0.7rem;
+  background: white;
+}
+
+.hoverOrange:hover {
+  color: orange;
+  cursor: pointer;
+}
+
+.active-filter {
+  font-weight: bold;
+  color: orange;
+}
