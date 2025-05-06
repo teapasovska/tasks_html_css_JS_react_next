@@ -7,6 +7,19 @@ const filterCont = document.querySelector(".filters");
 let allBikes = [];
 let availableBikes = [];
 
+const updateCounts = (data) => {
+  const showAllCount = document.getElementById("showAllCount");
+  const maleCount = document.getElementById("maleCount");
+  const femaleCount = document.getElementById("femaleCount");
+
+  const maleBikes = data.filter((bike) => bike.gender === "MALE").length;
+  const femaleBikes = data.filter((bike) => bike.gender === "FEMALE").length;
+
+  showAllCount.textContent = data.length;
+  maleCount.textContent = maleBikes;
+  femaleCount.textContent = femaleBikes;
+};
+
 const fetchBikes = async () => {
   try {
     const res = await fetch(
@@ -16,12 +29,13 @@ const fetchBikes = async () => {
     allBikes = data.products;
     renderCards(allBikes);
     addBrandFilters(allBikes);
+    updateCounts(allBikes);
+    document.getElementById("showAll").classList.add("active-filter");
   } catch (err) {
     console.error("Error fetching bikes:", err);
   }
 };
 
-// Function to filter bikes based on the search input
 function renderCards(data) {
   cardContainer.innerHTML = "";
   data.forEach((bike) => {
@@ -45,7 +59,7 @@ function renderCards(data) {
     h4.textContent = bike.name;
 
     const p = document.createElement("p");
-    p.textContent = bike.price;
+    p.textContent = `${bike.price} $`;
 
     innerTextDiv.append(h4, p);
     div.append(img, innerTextDiv);
@@ -55,49 +69,73 @@ function renderCards(data) {
 }
 
 function addBrandFilters(data) {
-  let brandSet = new Set();
+  const brandSet = new Set();
   availableBikes = data.slice();
 
   data.forEach((bike) => {
     brandSet.add(bike.brand);
   });
 
-  const div = document.createElement("div");
-  div.classList.add("filter");
-  div.style.display = "flex";
-  div.style.flexDirection = "column";
+  const filtersDiv = document.querySelector(".filters");
+  filtersDiv.innerHTML = "";
 
   brandSet.forEach((brand) => {
     const bikesOfBrand = data.filter((bike) => bike.brand === brand);
 
-    const divFlex = document.createElement("div");
-    divFlex.style.display = "flex";
-    divFlex.style.justifyContent = "space-between";
-
     const p = document.createElement("p");
+    p.classList.add("hoverOrange", "bikeType");
     p.textContent = brand;
-    p.classList.add("hoverOrange");
-    p.classList.add("bikeType");
 
-    const badge = document.createElement("p");
+    const badge = document.createElement("span");
+    badge.classList.add("badge");
     badge.textContent = bikesOfBrand.length;
 
-    divFlex.append(p, badge);
-    div.append(divFlex);
-  });
-
-  filterCont.append(div);
-
-  div.addEventListener("click", (e) => {
-    if (!e.target.classList.contains("bikeType")) return;
-
-    const selectedBrand = e.target.textContent;
-    const filtered = availableBikes.filter(
-      (bike) => bike.brand === selectedBrand
-    );
-    renderCards(filtered);
+    p.appendChild(badge);
+    filtersDiv.appendChild(p);
   });
 }
+
+function handleFilterClick(filterElements) {
+  filterElements.forEach((filter) => {
+    filter.addEventListener("click", () => {
+      const allFilters = [
+        document.querySelector("#showAll"),
+        ...document.querySelectorAll(".genderFilter p"),
+        ...document.querySelectorAll(".filters p"),
+      ];
+
+      allFilters.forEach((el) => el.classList.remove("active-filter"));
+
+      filter.classList.add("active-filter");
+    });
+  });
+
+  const filtersDiv = document.querySelector(".filters");
+  filtersDiv.addEventListener("click", (e) => {
+    if (e.target.tagName === "P") {
+      const allFilters = [
+        document.querySelector("#showAll"),
+        ...document.querySelectorAll(".genderFilter p"),
+        ...document.querySelectorAll(".filters p"),
+      ];
+
+      allFilters.forEach((el) => el.classList.remove("active-filter"));
+
+      e.target.classList.add("active-filter");
+
+      const selectedBrand = e.target.childNodes[0].nodeValue.trim();
+      const filtered = availableBikes.filter(
+        (bike) => bike.brand === selectedBrand
+      );
+      renderCards(filtered);
+    }
+  });
+}
+
+const showAllFilter = document.querySelector("#showAll");
+const genderFilters = document.querySelectorAll(".genderFilter p");
+
+handleFilterClick([showAllFilter, ...genderFilters]);
 
 window.addEventListener("DOMContentLoaded", fetchBikes);
 

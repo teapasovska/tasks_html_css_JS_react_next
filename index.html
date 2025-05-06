@@ -27,117 +27,127 @@
   </head>
   <body>
     <!-- start here -->
+	
+	
     <div class="wrapper">
       <nav class="d-flex align-items-center">
-        <a href="#">
-          <img src="img/logo.png" alt="bikeLogo" class="logo" />
-        </a>
+		<a href="#">
+			<img src="img/logo.png" alt="bikeLogo" class="logo" />
+
+		</a>
+
         <div class="ul-wrapper">
-          <ul class="ul-list">
-            <li class="hoverOrange">Home</li>
-            <li class="hoverOrange">Bikes</li>
-            <li class="hoverOrange">Gear</li>
-            <li class="hoverOrange">Parts</li>
-            <li class="hoverOrange">Tires</li>
-            <li class="hoverOrange">Servide-Info</li>
-            <li class="hoverOrange">Catalogues</li>
-            <li class="hoverOrange">Contact</li>
+          <ul class="ul-list ">
+            <li >Home</li>
+            <li >Bikes</li>
+            <li >Gear</li>
+            <li >Parts</li>
+            <li >Tires</li>
+            <li >Servide-Info</li>
+            <li >Catalogues</li>
+            <li >Contact</li>
           </ul>
         </div>
+
         <div class="search-shop">
           <i class="fas fa-search hoverOrange"></i>
           <i class="fas fa-shopping-bag hoverOrange"></i>
         </div>
       </nav>
-
       <div class="webName">
         <h1>Bikes</h1>
       </div>
-
       <div class="mainContainer d-flex">
         <div class="navContainer">
           <div class="FilterBy">
-            <h2 class="boldNames">Filter by:</h2>
+            <h2>Filter by:</h2>
           </div>
           <div class="showAll">
             <div class="filter">
-              <p class="hoverOrange active-filter" id="showAll">Show All</p>
+              <p id="showAll" class="hoverOrange">
+                Show All <span id="showAllCount" class="badge">0</span>
+              </p>
             </div>
           </div>
           <div class="Gender">
-            <h2 class="boldNames">Gender</h2>
+            <h2>Gender</h2>
             <div class="genderFilter">
-              <p id="male" class="hoverOrange">Male</p>
-              <p id="female" class="hoverOrange">Female</p>
+              <p id="male" class="hoverOrange">
+                Male <span id="maleCount" class="badge">0</span>
+              </p>
+              <p id="female" class="hoverOrange">
+                Female <span id="femaleCount" class="badge">0</span>
+              </p>
             </div>
           </div>
           <div class="Brand">
-            <h2 class="boldNames">Brand</h2>
-            <div class="filters" id="brandFilters"></div>
+            <h2>Brand</h2>
+            <div class="filters"></div>
           </div>
         </div>
-
-        <div class="cardWrapper"></div>
+        <div class="cardWrapper">
+       
+          </div>
+        </div>
       </div>
 
-      <footer>
-        <div class="socialShare">
-          <h2>Social Share</h2>
-          <div class="iconFlex">
-            <div class="iconBg">
-              <a href="#" class="iconsFooter color-white"
-                ><i class="fab fa-facebook-f"></i
-              ></a>
-            </div>
-            <div class="iconBg">
-              <a href="#" class="iconsFooter color-white"
-                ><i class="fab fa-instagram"></i
-              ></a>
-            </div>
-            <div class="iconBg">
-              <a href="#" class="iconsFooter color-white"
-                ><i class="fab fa-twitter"></i
-              ></a>
-            </div>
-            <div class="iconBg">
-              <a href="#" class="iconsFooter color-white"
-                ><i class="fab fa-linkedin-in"></i
-              ></a>
-            </div>
-          </div>
+
+	  <footer>
+		<div class="socialShare">
+			<h2>Social Share</h2>
+      <div class="iconFlex">
+        <div class="iconBg">
+          <a href="#" class="iconsFooter color-white"><i class="fab fa-facebook-f"></i></a href="#">
+  
         </div>
-        <div class="event">
-          <h2>Event info</h2>
-          <p class="hoverOrange">Enter now</p>
-          <p class="hoverOrange">Enter Info</p>
-          <p class="hoverOrange">Course Maps</p>
-          <p class="hoverOrange">Race Pack</p>
-          <p class="hoverOrange">Results</p>
-          <p class="hoverOrange">FAQs</p>
-          <p class="hoverOrange">Am I Registered</p>
+        <div class="iconBg">
+  
+          <a href="#" class="iconsFooter color-white"><i class="fab fa-instagram"></i></a href="#">
         </div>
-        <div class="registration">
-          <h2>Registration</h2>
-          <p class="hoverOrange">Volunteers</p>
-          <p class="hoverOrange">Gallery</p>
-          <p class="hoverOrange">Press</p>
-          <p class="hoverOrange">Results</p>
-          <p class="hoverOrange">Privacy Policy</p>
-          <p class="hoverOrange">Servise Plus</p>
-          <p class="hoverOrange">Contacts</p>
+        <div class="iconBg">
+  
+          <a href="#" class="iconsFooter color-white "><i class="fab fa-twitter"></i></a href="#">
         </div>
-        <div class="schedule">
-          <h2>Schedule</h2>
-          <p class="hoverOrange">Gallery</p>
-          <p class="hoverOrange">About</p>
-          <p class="hoverOrange">Videos</p>
-          <p class="hoverOrange">Results</p>
-          <p class="hoverOrange">FAQs</p>
-          <p class="hoverOrange">Results</p>
-          <p class="hoverOrange">Volunteers</p>
+        <div class="iconBg">
+  
+          <a href="#" class="iconsFooter color-white"><i class="fab fa-linkedin-in"></i></a href="#">
         </div>
-      </footer>
+
+      </div>
+		</div>
+		<div class="event">
+			<h2>Event info</h2>
+			<p >Enter now</p>
+			<p >Enter Info</p>
+			<P >Course Maps</P>
+			<p >Race Pack</p>
+			<p >Results</p>
+			<p >FAQs</p>
+			<p >Am I Registered</p>
+		</div>
+		<div class="registration">
+			<h2>Registration</h2>
+			<p >Volunteers</p>
+			<p >Gallery</p>
+			<p >Press</p>
+			<p >Results</p>
+			<p >Privacy Policy</p>
+			<p >Servise Plus</p>
+			<p >Contacts</p>
+		</div>
+		<div class="schedule">
+			<h2>Schedule</h2>
+			<p 	>Gallery</p>
+			<p 	>About</p>
+			<p	>Videos</p>
+			<p >Results</p>
+			<p 	>FAQs</p>
+			<p 	>Results</p>
+			<p 	>Volunteers</p>
+		</div>
+	  </footer>
     </div>
+
 
     <!-- jQuery library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.js"></script>
