@@ -1,0 +1,41 @@
+.placesContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.placesParent {
+  position: relative;
+}
+
+.imgDesc {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  white-space: nowrap;
+  color: white;
+}
+
+.placesContainer img {
+  width: 100%;
+  filter: blur(8px);
+  -webkit-filter: blur(1px);
+}
+
+@media (max-width: 768px) {
+  .placesContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .placesContainer img {
+    height: 23rem;
+  }
+}
+@media (max-width: 425px) {
+  .placesContainer {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .placesContainer img {
+    height: 26rem;
+  }
+}
