@@ -1,249 +1,483 @@
 /* CSS Resets */
 * {
-    box-sizing: border-box;
-  }
-  body {
-    margin: 0;
-    font-weight: bold;
-    font-family: "Ubuntu", sans-serif;
-    font-family: "Ubuntu Mono", monospace;
-    background-color: lightgray;
-  }
-  
-  h1, h2, h3, h4, h5, h6, ul, li, p {
-    margin-top: 0;
-  }
-  
-  img {
-    max-width: 100%;
-  }
-  
-  .color-white {
-    color: white;
-  }
-  
-  .text-center {
-    text-align: center;
-  }
-  .underline:hover {
-    text-decoration: underline;
-    color: black;
-  }
-  .color-gray {
-    color: gray;
-  }
-  
-  .d-flex {
-    display: flex;
-  }
-  
-  .justify-content-center {
-    justify-content: center;
-  }
-  .justify-content-spaceBetween {
-    justify-content: space-between;
-  }
-  
-  .align-items-center {
-    align-items: center;
-  }
-  
-  .wrapper {
-    width: 85%;
-    margin: 0 auto;
-  }
-  .navigation {
-    background-color: white;
-    
-  }
-  
-  nav {
-    justify-content: space-between;
-    background-color: white;
-    padding: 0 2rem;
-    font-size: 1.5rem;
-  }
-  
-  .search-shop {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .ul-list {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0;
-    padding: 0;
-  }
-  
-  .ul-list li {
-    font-size: 1.5rem;
-    margin-right: 1.3rem;
-    list-style-type: none;
-  }
-  
-  .logo {
-    width: 15rem;
-  }
-  
-  .fa-search {
-    font-size: 1.5rem;
-    margin-right: 1rem;
-  }
-  
-  .fa-shopping-bag {
-    font-size: 1.5rem;
-  }
-  
-  .webName {
-    background-color: white;
-    text-align: left;
-    padding: 1.5rem;
-    border-top: 1px solid lightgray;
-    border-bottom: 1px solid lightgray;
-  }
-  
-  
-  .webName h1 {
-    font-size: 4rem;
-    margin: 0;
-    color: black;
-  }
-  
-  /* .mainContainer {
-    margin-top: 3rem;
-  } */
-  
-  .navContainer {
-    flex-basis: 30%;
-    background-color: white;
-    padding: 1rem;
-  }
-  
-  .card-parent {
-    width: 33.333%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .card-inner {
-    background-color: orange;
-    width: 100%;
-    margin: 1rem; 
-     transition: transform 0.3s ease; 
-  }
-  .card-inner:hover .bikeImg{
-    transform: scale(1.05); 
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-weight: bold;
+  font-family: "Ubuntu", sans-serif;
+  font-family: "Ubuntu Mono", monospace;
+  background-color: lightgray;
+}
 
-  }
-  .card-inner:hover{
-    text-decoration: underline;
-    border: 2px solid orange;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+ul,
+li,
+p {
+  margin-top: 0;
+}
 
-  }
-  .cardWrapper {
-    display: flex;
-    flex-wrap: wrap;
-    flex-basis: 70%;
-    background-color: white;
-    margin-right: -15px;
-  }
-  
-  .bikeImg {
-    background-color: white;
-    height: 20vh;
-    width: 100%;
-    transition: transform 0.3s ease;
-  }
-  
-  .filter {
-    padding: 0;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-  
-  .genderFilter {
-    display: block;
-    padding: 0;
-  }
-  
-  .genderFilter li {
-    list-style-type: none;
-  }
-  
-  .filter li {
-    list-style-type: none;
-  }
-  
-  .cardInnerDiv {
-    padding: 0.7rem;
-    height: 10vh;
-  }
-  
-  .nesto {
-    justify-content: space-between;
-  }
-  
-  .card-border {
-    border: 2px solid lightgray;
-  }
-  
-  .card-hover:hover {
-    border: 2px solid orange;
-  }
-  
-  .boldNames {
-    font-size: 2rem;
-  }
-  
-  .hoverOrange:hover {
-    color: orange;
-    cursor: pointer;
-  }
-  
-  footer {
-    display: flex;
-    padding: 3rem;
-  }
-  
-  .socialShare {
-    flex-basis: 25%;
-  }
-  
-  .event {
-    flex-basis: 25%;
-  }
-  
-  .registration {
-    flex-basis: 25%;
-  }
-  
-  .schedule {
-    flex-basis: 25%;
-  }
-  
-  .iconsFooter {
-    font-size: 2rem;
-    margin: 0;
-  }
-  
-  .iconBg {
-    padding: 1.5rem;
-    background-color: orange;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-right: 2rem;
-  }
-  
-  .iconBg:hover {
-    background-color: silver;
-  }
-  
-  .iconFlex {
-    display: flex;
-  }
-  
+img {
+  max-width: 100%;
+}
+
+.color-white {
+  color: white;
+}
+
+.text-center {
+  text-align: center;
+}
+.underline:hover {
+  text-decoration: underline;
+  color: black;
+}
+.color-gray {
+  color: gray;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+.justify-content-spaceBetween {
+  justify-content: space-between;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.wrapper {
+  width: 85%;
+  margin: 0 auto;
+}
+.navigation {
+  background-color: white;
+}
+
+nav {
+  justify-content: space-between;
+  background-color: white;
+  padding: 0 2rem;
+  font-size: 1rem;
+}
+
+.search-shop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ul-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.ul-list li {
+  font-size: 1rem;
+  margin-right: 1.3rem;
+  list-style-type: none;
+}
+
+.logo {
+  width: 10rem;
+}
+
+.fa-search {
+  font-size: 1rem;
+  margin-right: 1rem;
+}
+
+.fa-shopping-bag {
+  font-size: 1rem;
+}
+
+.webName {
+  background-color: white;
+  text-align: left;
+  padding: 1.5rem;
+  border-top: 1px solid lightgray;
+  border-bottom: 1px solid lightgray;
+}
+
+.webName h1 {
+  font-size: 4rem;
+  margin: 0;
+  color: black;
+}
+
+.navContainer {
+  flex-basis: 30%;
+  background-color: white;
+  padding: 1rem;
+}
+
+.card-parent {
+  width: 33.333%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-inner {
+  background-color: orange;
+  width: 100%;
+  margin: 1rem;
+  transition: transform 0.3s ease;
+}
+.card-inner:hover .bikeImg {
+  transform: scale(1.05);
+}
+.card-inner:hover {
+  text-decoration: underline;
+  border: 2px solid orange;
+}
+.cardWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  flex-basis: 70%;
+  background-color: white;
+  margin-right: -15px;
+}
+
+.bikeImg {
+  background-color: white;
+  height: 20vh;
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.filter {
+  padding: 0;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.genderFilter {
+  display: block;
+  padding: 0;
+}
+
+.genderFilter li {
+  list-style-type: none;
+}
+
+.filter li {
+  list-style-type: none;
+}
+
+.cardInnerDiv {
+  padding: 0.3rem;
+  height: 10vh;
+  font-size: 0.8rem;
+}
+
+.nesto {
+  justify-content: space-between;
+}
+
+.card-border {
+  border: 2px solid lightgray;
+}
+
+.card-hover:hover {
+  border: 2px solid orange;
+}
+
+.boldNames {
+  font-size: 2rem;
+}
+
+.hoverOrange:hover {
+  color: orange;
+  cursor: pointer;
+}
+
+footer {
+  display: flex;
+  padding: 2rem;
+}
+
+.socialShare {
+  flex-basis: 25%;
+}
+
+.event {
+  flex-basis: 25%;
+}
+
+.registration {
+  flex-basis: 25%;
+}
+
+.schedule {
+  flex-basis: 25%;
+}
+
+.iconsFooter {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.iconBg {
+  padding: 1rem;
+  background-color: orange;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 2rem;
+}
+
+.iconBg:hover {
+  background-color: silver;
+}
+
+.iconFlex {
+  display: flex;
+}
+
+.navContainer,
+.filter,
+.genderFilter,
+.filter li,
+.genderFilter li,
+.filters p,
+.showAll p {
+  font-family: "Ubuntu", "Ubuntu Mono", Arial, sans-serif;
+  font-size: 1rem;
+}
+
+.filters {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.filters .filter-group-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 0.3rem;
+  margin-top: 0.7rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0.1rem 0;
+  padding: 0.2rem 0.1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.15s, color 0.15s;
+  color: #222;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: none;
+  font-family: "Ubuntu", "Ubuntu Mono", Arial, sans-serif;
+  font-weight: normal;
+  justify-content: flex-start;
+}
+
+.filter-row .filter-label {
+  flex: 1 1 auto;
+  text-align: left;
+  font-weight: normal;
+  color: inherit;
+}
+
+.filter-row .badge {
+  margin-left: 0.7rem;
+  background: #6c757d;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 0.15rem 0.7rem;
+  min-width: 2rem;
+  text-align: center;
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+}
+
+.filter-row.active-filter {
+  color: #ffb300;
+  font-weight: bold;
+  background: none;
+  outline: none;
+}
+.filter-row.active-filter .badge {
+  background: #ffb300 !important;
+  color: #fff !important;
+}
+
+.filter-row:active,
+.filter-row.active-filter {
+  color: #ffb300;
+  font-weight: bold;
+  background: none;
+  outline: none;
+}
+.filter-row:active .badge,
+.filter-row.active-filter .badge {
+  background: #ffb300 !important;
+  color: #fff !important;
+}
+
+.filter-row:not(.active-filter):hover,
+.filter-row:not(.active-filter):focus {
+  color: #ffb300;
+  background: #fffbe6;
+}
+.filter-row:not(.active-filter):hover .badge,
+.filter-row:not(.active-filter):focus .badge {
+  background: #ffb300;
+  color: #fff;
+}
+
+.filter-row.active-filter,
+.filter-row.active-filter:hover,
+.filter-row.active-filter:focus,
+.filter-row:active {
+  color: #ffb300;
+  font-weight: bold;
+  background: none;
+  outline: none;
+}
+.filter-row.active-filter .badge,
+.filter-row.active-filter:hover .badge,
+.filter-row.active-filter:focus .badge,
+.filter-row:active .badge {
+  background: #ffb300 !important;
+  color: #fff !important;
+}
+
+.filters ul,
+.filters li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.filter,
+.genderFilter,
+.filter li,
+.genderFilter li,
+.filters p,
+.showAll p,
+.filter li .badge,
+.genderFilter li .badge,
+.filters p .badge,
+.showAll p .badge {
+  all: unset;
+  display: revert;
+  font: revert;
+  color: revert;
+  background: revert;
+  padding: 0;
+  margin: 0;
+  text-transform: none;
+  letter-spacing: normal;
+  border-radius: 0;
+  box-shadow: none;
+  transition: none;
+  cursor: revert;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin: 0.1rem 0;
+  padding: 0.2rem 0.1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.15s, color 0.15s;
+  color: #222;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: none;
+  font-family: "Ubuntu", "Ubuntu Mono", Arial, sans-serif;
+  font-weight: normal;
+  justify-content: flex-start;
+}
+
+.filter-row .filter-label {
+  flex: 1 1 auto;
+  text-align: left;
+  font-weight: normal;
+  color: inherit;
+}
+
+.filter-row .badge {
+  margin-left: 0.7rem;
+  background: #6c757d;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 0.1rem 0.7rem;
+  min-width: 2rem;
+  text-align: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s;
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.filter-row.active-filter {
+  color: #ffb300;
+  font-weight: bold;
+  background: none;
+  outline: none;
+}
+.filter-row.active-filter .badge {
+  background: #ffb300 !important;
+  color: #fff !important;
+}
+
+.filter-row:not(.active-filter):hover,
+.filter-row:not(.active-filter):focus {
+  color: #ffb300;
+  background: none;
+}
+.filter-row:not(.active-filter):hover .badge,
+.filter-row:not(.active-filter):focus .badge {
+  background: #ffb300;
+  color: #fff;
+}
+
+.filters ul,
+.filters li {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.filter-divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin: 1rem 0 0.7rem 0;
+}
