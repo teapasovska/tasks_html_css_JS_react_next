@@ -1,0 +1,249 @@
+/* CSS Resets */
+* {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-weight: bold;
+    font-family: "Ubuntu", sans-serif;
+    font-family: "Ubuntu Mono", monospace;
+    background-color: lightgray;
+  }
+  
+  h1, h2, h3, h4, h5, h6, ul, li, p {
+    margin-top: 0;
+  }
+  
+  img {
+    max-width: 100%;
+  }
+  
+  .color-white {
+    color: white;
+  }
+  
+  .text-center {
+    text-align: center;
+  }
+  .underline:hover {
+    text-decoration: underline;
+    color: black;
+  }
+  .color-gray {
+    color: gray;
+  }
+  
+  .d-flex {
+    display: flex;
+  }
+  
+  .justify-content-center {
+    justify-content: center;
+  }
+  .justify-content-spaceBetween {
+    justify-content: space-between;
+  }
+  
+  .align-items-center {
+    align-items: center;
+  }
+  
+  .wrapper {
+    width: 85%;
+    margin: 0 auto;
+  }
+  .navigation {
+    background-color: white;
+    
+  }
+  
+  nav {
+    justify-content: space-between;
+    background-color: white;
+    padding: 0 2rem;
+    font-size: 1.5rem;
+  }
+  
+  .search-shop {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .ul-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .ul-list li {
+    font-size: 1.5rem;
+    margin-right: 1.3rem;
+    list-style-type: none;
+  }
+  
+  .logo {
+    width: 15rem;
+  }
+  
+  .fa-search {
+    font-size: 1.5rem;
+    margin-right: 1rem;
+  }
+  
+  .fa-shopping-bag {
+    font-size: 1.5rem;
+  }
+  
+  .webName {
+    background-color: white;
+    text-align: left;
+    padding: 1.5rem;
+    border-top: 1px solid lightgray;
+    border-bottom: 1px solid lightgray;
+  }
+  
+  
+  .webName h1 {
+    font-size: 4rem;
+    margin: 0;
+    color: black;
+  }
+  
+  /* .mainContainer {
+    margin-top: 3rem;
+  } */
+  
+  .navContainer {
+    flex-basis: 30%;
+    background-color: white;
+    padding: 1rem;
+  }
+  
+  .card-parent {
+    width: 33.333%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .card-inner {
+    background-color: orange;
+    width: 100%;
+    margin: 1rem; 
+     transition: transform 0.3s ease; 
+  }
+  .card-inner:hover .bikeImg{
+    transform: scale(1.05); 
+
+  }
+  .card-inner:hover{
+    text-decoration: underline;
+    border: 2px solid orange;
+
+  }
+  .cardWrapper {
+    display: flex;
+    flex-wrap: wrap;
+    flex-basis: 70%;
+    background-color: white;
+    margin-right: -15px;
+  }
+  
+  .bikeImg {
+    background-color: white;
+    height: 20vh;
+    width: 100%;
+    transition: transform 0.3s ease;
+  }
+  
+  .filter {
+    padding: 0;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .genderFilter {
+    display: block;
+    padding: 0;
+  }
+  
+  .genderFilter li {
+    list-style-type: none;
+  }
+  
+  .filter li {
+    list-style-type: none;
+  }
+  
+  .cardInnerDiv {
+    padding: 0.7rem;
+    height: 10vh;
+  }
+  
+  .nesto {
+    justify-content: space-between;
+  }
+  
+  .card-border {
+    border: 2px solid lightgray;
+  }
+  
+  .card-hover:hover {
+    border: 2px solid orange;
+  }
+  
+  .boldNames {
+    font-size: 2rem;
+  }
+  
+  .hoverOrange:hover {
+    color: orange;
+    cursor: pointer;
+  }
+  
+  footer {
+    display: flex;
+    padding: 3rem;
+  }
+  
+  .socialShare {
+    flex-basis: 25%;
+  }
+  
+  .event {
+    flex-basis: 25%;
+  }
+  
+  .registration {
+    flex-basis: 25%;
+  }
+  
+  .schedule {
+    flex-basis: 25%;
+  }
+  
+  .iconsFooter {
+    font-size: 2rem;
+    margin: 0;
+  }
+  
+  .iconBg {
+    padding: 1.5rem;
+    background-color: orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 2rem;
+  }
+  
+  .iconBg:hover {
+    background-color: silver;
+  }
+  
+  .iconFlex {
+    display: flex;
+  }
+  
