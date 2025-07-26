@@ -81,6 +81,12 @@
           "author": "scsdac",
           "comment": "hahaha",
           "stars": 4
+        },
+        {
+          "id": 2,
+          "author": "jsjas",
+          "comment": "mahbcjkasc",
+          "stars": 4
         }
       ],
       "description": "No description available"
@@ -96,7 +102,15 @@
       "slug": "pot-a-soup-kitchen",
       "email": "pot-a-soup-kitchen@gmail.com",
       "id": "5f5eccf3e923d0aca3e7d41d",
-      "reviewsList": []
+      "reviewsList": [
+        {
+          "id": 0,
+          "author": "csdac",
+          "comment": "sdfcds",
+          "stars": 5
+        }
+      ],
+      "description": "No description available"
     },
     {
       "reviews": 0,

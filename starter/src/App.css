@@ -280,74 +280,113 @@ nav a:last-child {
   margin-bottom: 24px;
   letter-spacing: 1px;
 }
+
+/* Enhanced review card styling for screenshot look */
 .review-card {
-  background: #f5f5f5;
-  border-radius: 8px;
-  padding: 16px 24px;
-  margin-bottom: 16px;
-  font-size: 1rem;
-}
-.review-card:not(:last-child) {
-  margin-bottom: 16px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  padding: 20px 32px;
+  margin-bottom: 24px;
+  font-size: 1.08rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
 }
 .review-card strong {
+  display: block;
+  font-weight: 700;
   color: #222;
+  margin-bottom: 4px;
+}
+.review-card .review-author {
+  color: #222;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.review-card .review-message {
+  color: #222;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.review-card .review-stars {
+  color: #222;
+  font-weight: 600;
 }
 .review-card span {
-  color: #333;
+  color: #222;
+  font-weight: 600;
 }
 
+/* Modern review form styling */
 .review-form-section {
-  margin-top: 40px;
-  margin-bottom: 24px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+  max-width: 600px;
+  margin: 40px auto 24px auto;
 }
 .review-form-title {
   text-align: center;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  margin-bottom: 16px;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+  color: #222;
 }
 .review-form {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  max-width: 700px;
+  gap: 18px;
+  max-width: 500px;
   margin: 0 auto;
+}
+.review-form label {
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 6px;
 }
 .review-form input,
 .review-form textarea {
-  padding: 8px;
-  border-radius: 4px;
-  border: 1px solid #ccc;
-  font-size: 1rem;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1.05rem;
+  background: #fafafa;
+  margin-top: 4px;
+  transition: border 0.2s;
+}
+.review-form input:focus,
+.review-form textarea:focus {
+  border-color: #ff6f4d;
+  outline: none;
 }
 .review-form textarea {
-  min-height: 48px;
+  min-height: 60px;
   resize: vertical;
 }
-.review-form label {
-  font-weight: 500;
-  color: #222;
-}
-.review-form .stars {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
 .review-form button {
-  background: #27ae60;
+  background: #ff6f4d;
   color: #fff;
   border: none;
-  border-radius: 4px;
-  padding: 12px;
-  font-size: 1rem;
-  font-weight: 600;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 1.1rem;
+  font-weight: 700;
   cursor: pointer;
-  margin-top: 8px;
-  transition: background 0.2s;
+  margin-top: 12px;
+  transition: background 0.2s, transform 0.1s;
 }
 .review-form button:hover {
-  background: #219150;
+  background: #e74c3c;
+  transform: scale(1.03);
+}
+.review-form .error {
+  color: #e74c3c;
+  font-size: 1rem;
+  margin-top: 8px;
+  text-align: center;
 }
 
 .hero h2 {
@@ -378,6 +417,28 @@ nav a:last-child {
 }
 .cuisines button:hover {
   background: #e74c3c;
+}
+
+/* Center heading and image for Surprise Me navigation */
+.centered-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.centered-detail .restaurant-detail-title {
+  text-align: center;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+.centered-detail .restaurant-detail-image {
+  /* max-width: 400px; */
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+  display: block;
 }
 
 @media (max-width: 800px) {

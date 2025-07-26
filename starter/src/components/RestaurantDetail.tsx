@@ -60,14 +60,22 @@ const RestaurantDetail: React.FC = () => {
   };
 
   return (
-    <div>
-      <h2>{restaurant.businessname}</h2>
-      <img src={restaurant.image} alt={restaurant.businessname} />
-      <p>{restaurant.description}</p>
-      <p>Location: {restaurant.address}</p>
-      <p>Type: {restaurant.restauranttype}</p>
-      <p>Reviews: {restaurant.reviewsList.length}</p>
-      <p>Rating: {avgRating}</p>
+    <div className="restaurant-detail-container">
+      <div className="centered-detail">
+        <h2 className="restaurant-detail-title">{restaurant.businessname}</h2>
+        <img
+          className="restaurant-detail-image"
+          src={restaurant.image}
+          alt={restaurant.businessname}
+        />
+      </div>
+      <div className="restaurant-detail-info">
+        <p className="desc">{restaurant.description}</p>
+        <p>Location: {restaurant.address}</p>
+        <p>Type: {restaurant.restauranttype}</p>
+        <p>Reviews: {restaurant.reviewsList.length}</p>
+        <p className="rating">Rating: {avgRating}</p>
+      </div>
       <div className="reviews-section">
         <h3 className="reviews-title">Reviews</h3>
         {restaurant.reviewsList.length === 0 ? (
