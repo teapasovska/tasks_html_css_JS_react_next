@@ -5,9 +5,10 @@ import { useFavoritesStore } from "../store/favoritesStore";
 
 interface Props {
   restaurant: Restaurant;
+  className?: string;
 }
 
-const RestaurantCard: React.FC<Props> = ({ restaurant }) => {
+const RestaurantCard: React.FC<Props> = ({ restaurant, className }) => {
   const favorites = useFavoritesStore((state) => state.favorites);
   const toggleFavorite = useFavoritesStore((state) => state.toggleFavorite);
   const isFavorite = favorites.includes(restaurant.id);
@@ -20,16 +21,21 @@ const RestaurantCard: React.FC<Props> = ({ restaurant }) => {
       : "N/A";
 
   return (
-    <div className="restaurant-card">
-      <Link to={`/restaurant/${restaurant.id}`}>
-        <img src={restaurant.image} alt={restaurant.businessname} />
-        <h3>{restaurant.businessname}</h3>
-        <p>{restaurant.restauranttype}</p>
-        <p>Rating: {avgRating}</p>
-      </Link>
+    <div className={className || "restaurant-card"}>
       <button onClick={() => toggleFavorite(restaurant.id)}>
         {isFavorite ? "❤️" : "🤍"}
       </button>
+      <Link to={`/restaurant/${restaurant.id}`}>
+        <img src={restaurant.image} alt={restaurant.businessname} />
+        <h3>{restaurant.businessname}</h3>
+        <p style={{ color: "#e74c3c", fontWeight: "bold" }}>
+          {restaurant.restauranttype}
+        </p>
+        <p className="rating">rating - {avgRating},</p>
+        <p className="reviews">
+          based on {restaurant.reviewsList.length} reviews
+        </p>
+      </Link>
     </div>
   );
 };

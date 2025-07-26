@@ -1,15 +1,20 @@
+a {
+  text-decoration: none !important;
+  color: black !important;
+}
+
 .flex {
   display: flex;
   flex-wrap: wrap;
 }
 
 .container {
-  max-width: 1115px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-bottom: 30px;
-  margin-bottom: 60px;
-  border-bottom: 2px solid black;
+  max-width: none;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+  padding-bottom: 0;
+  border-bottom: none;
 }
 
 .res {
@@ -34,7 +39,6 @@ img {
   display: block;
 }
 
-
 .cuisine {
   margin-right: 15px;
 }
@@ -50,7 +54,7 @@ img {
 .restaurant-card {
   background: #fff;
   border-radius: 16px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
   padding: 0;
   width: 240px;
   display: flex;
@@ -60,7 +64,7 @@ img {
   transition: box-shadow 0.2s;
 }
 .restaurant-card:hover {
-  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
 }
 .restaurant-card img {
   width: 100%;
@@ -106,71 +110,85 @@ img {
 .favorites {
   display: flex;
   flex-direction: column;
-  gap: 32px;
-  justify-content: center;
+  gap: 40px;
   margin-top: 32px;
-  max-width: 900px;
-  margin-left: auto;
-  margin-right: auto;
+  width: 100%;
+  align-items: center;
 }
 
 .favorite-card {
-  background: #f8f8f8;
-  border-radius: 16px;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
   overflow: hidden;
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: stretch;
   position: relative;
-  min-height: 180px;
+  min-height: 260px;
+  margin-bottom: 0;
 }
 .favorite-card img {
   width: 100%;
-  max-width: 300px;
-  height: 180px;
+  height: 260px;
   object-fit: cover;
-  border-radius: 16px 0 0 16px;
+  border-radius: 20px 20px 0 0;
 }
 .favorite-card-content {
-  flex: 1;
-  padding: 24px 32px 24px 24px;
+  padding: 32px 40px 32px 40px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
 }
 .favorite-card h3 {
-  margin: 0 0 8px 0;
-  font-size: 1.15rem;
-  font-weight: 600;
-  text-transform: lowercase;
+  margin: 24px 0 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: none;
 }
 .favorite-card .type {
   color: #e74c3c;
-  font-size: 1rem;
-  margin-bottom: 8px;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  font-weight: 600;
 }
 .favorite-card .rating {
   color: #222;
-  font-size: 0.95rem;
-  margin-bottom: 4px;
+  font-size: 1.05rem;
+  margin-bottom: 6px;
 }
 .favorite-card .reviews {
   color: #888;
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 .favorite-card .heart {
   position: absolute;
-  top: 16px;
-  left: 16px;
-  font-size: 2rem;
-  color: #e74c3c;
+  top: 32px;
+  left: 32px;
+  font-size: 2.4rem;
+  color: #ff6f4d;
+  z-index: 2;
+}
+.favorite-card button {
+  position: absolute;
+  top: 32px;
+  left: 32px;
+  background: none;
+  border: none;
+  font-size: 2.4rem;
+  color: #ff6f4d;
+  cursor: pointer;
+  z-index: 2;
 }
 .favorites-title {
   text-align: center;
-  font-size: 1.4rem;
+  font-size: 2.2rem;
   font-weight: 700;
-  margin: 40px 0 32px 0;
+  margin: 48px 0 32px 0;
   letter-spacing: 1px;
 }
 
@@ -332,6 +350,36 @@ nav a:last-child {
   background: #219150;
 }
 
+.hero h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.cuisines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin: 32px 0 24px 0;
+}
+.cuisines button {
+  background: #ff6f4d;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: background 0.2s;
+}
+.cuisines button:hover {
+  background: #e74c3c;
+}
+
 @media (max-width: 800px) {
   .restaurant-detail-container {
     padding: 16px 0;
@@ -346,15 +394,18 @@ nav a:last-child {
 
 @media (max-width: 900px) {
   .favorite-card {
-    flex-direction: column;
     min-height: unset;
   }
   .favorite-card img {
-    max-width: 100%;
-    border-radius: 16px 16px 0 0;
     height: 160px;
   }
   .favorite-card-content {
     padding: 16px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .favorite-card {
+    width: 1200px !important;
   }
 }

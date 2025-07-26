@@ -4,7 +4,7 @@ import { useRestaurantContext } from "../context/RestaurantContext";
 
 const RestaurantDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
-  const { restaurants } = useRestaurantContext();
+  const { restaurants, setRestaurants } = useRestaurantContext();
 
   // Move hooks before any return
   const [author, setAuthor] = useState("");
@@ -45,7 +45,13 @@ const RestaurantDetail: React.FC = () => {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(updatedRestaurant),
       });
-      window.location.reload();
+      // Update context state instead of reloading
+      setRestaurants((prev) =>
+        prev.map((r) => (r.id === restaurant.id ? updatedRestaurant : r))
+      );
+      setAuthor("");
+      setComment("");
+      setStars(5);
     } catch (err) {
       setError("Failed to add review.");
     } finally {

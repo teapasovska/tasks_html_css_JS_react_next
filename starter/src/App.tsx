@@ -4,7 +4,7 @@ import { RestaurantProvider } from "./context/RestaurantContext";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./Home";
-import AllRestaurants from "./components/AllRestaurants";
+
 import RestaurantDetail from "./components/RestaurantDetail";
 import PopularRestaurants from "./components/PopularRestaurants";
 import SurpriseRestaurant from "./components/SurpriseRestaurant";

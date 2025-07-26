@@ -13,7 +13,9 @@ const Favorites: React.FC = () => {
       {favRestaurants.length === 0 ? (
         <p>No favorites yet.</p>
       ) : (
-        favRestaurants.map((r) => <RestaurantCard key={r.id} restaurant={r} />)
+        favRestaurants.map((r) => (
+          <RestaurantCard key={r.id} restaurant={r} className="favorite-card" />
+        ))
       )}
     </div>
   );
