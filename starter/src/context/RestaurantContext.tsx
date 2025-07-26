@@ -31,10 +31,16 @@ export const RestaurantProvider = ({ children }: { children: ReactNode }) => {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://localhost:5001/restaurants")
+    fetch("http://localhost:3001/restaurants")
       .then((res) => res.json())
       .then((data) => {
-        setRestaurants(data);
+        setRestaurants(
+          data.map((r: any) => ({
+            ...r,
+            // fallback for missing description
+            description: r.description || "No description available",
+          }))
+        );
         setLoading(false);
       });
   }, []);

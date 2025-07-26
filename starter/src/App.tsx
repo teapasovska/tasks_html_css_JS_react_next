@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { RestaurantProvider } from "./context/RestaurantContext";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import Home from "./Home";
 import AllRestaurants from "./components/AllRestaurants";
 import RestaurantDetail from "./components/RestaurantDetail";
 import PopularRestaurants from "./components/PopularRestaurants";
@@ -18,7 +19,7 @@ const App: React.FC = () => (
       <Navbar />
       <main>
         <Routes>
-          <Route path="/" element={<AllRestaurants />} />
+          <Route path="/" element={<Home />} />
           <Route path="/restaurant/:id" element={<RestaurantDetail />} />
           <Route path="/popular" element={<PopularRestaurants />} />
           <Route path="/surprise" element={<SurpriseRestaurant />} />

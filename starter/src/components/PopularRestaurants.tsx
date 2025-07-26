@@ -6,7 +6,7 @@ const PopularRestaurants: React.FC = () => {
   const { restaurants, loading } = useRestaurantContext();
   if (loading) return <div>Loading...</div>;
   const sorted = [...restaurants]
-    .sort((a, b) => b.reviews.length - a.reviews.length)
+    .sort((a, b) => (b.reviewsList?.length || 0) - (a.reviewsList?.length || 0))
     .slice(0, 10);
   return (
     <div className="popular-restaurants">

@@ -6,11 +6,16 @@ export interface Review {
 }
 
 export interface Restaurant {
-  id: number;
-  name: string;
-  type: string;
+  id: string;
+  businessname: string;
+  restauranttype: string;
   image: string;
-  reviews: Review[];
-  description: string;
-  location: string;
+  reviewsList: Review[];
+  address: string;
+  // Optional fields from db.json
+  description?: string;
+  phone?: string;
+  email?: string;
+  parkinglot?: boolean;
+  slug?: string;
 }

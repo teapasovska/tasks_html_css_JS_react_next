@@ -5,7 +5,7 @@ import RestaurantCard from "./RestaurantCard";
 
 const Favorites: React.FC = () => {
   const { restaurants, loading } = useRestaurantContext();
-  const { favorites } = useFavoritesStore();
+  const favorites = useFavoritesStore((state) => state.favorites);
   if (loading) return <div>Loading...</div>;
   const favRestaurants = restaurants.filter((r) => favorites.includes(r.id));
   return (

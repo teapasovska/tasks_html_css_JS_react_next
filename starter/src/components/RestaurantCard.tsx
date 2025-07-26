@@ -8,31 +8,27 @@ interface Props {
 }
 
 const RestaurantCard: React.FC<Props> = ({ restaurant }) => {
-  const { favorites, addFavorite, removeFavorite } = useFavoritesStore();
+  const favorites = useFavoritesStore((state) => state.favorites);
+  const toggleFavorite = useFavoritesStore((state) => state.toggleFavorite);
   const isFavorite = favorites.includes(restaurant.id);
-  const avgRating = restaurant.reviews.length
-    ? (
-        restaurant.reviews.reduce((sum, r) => sum + r.stars, 0) /
-        restaurant.reviews.length
-      ).toFixed(1)
-    : "N/A";
+  const avgRating =
+    restaurant.reviewsList && restaurant.reviewsList.length
+      ? (
+          restaurant.reviewsList.reduce((sum, r) => sum + r.stars, 0) /
+          restaurant.reviewsList.length
+        ).toFixed(1)
+      : "N/A";
 
   return (
     <div className="restaurant-card">
       <Link to={`/restaurant/${restaurant.id}`}>
-        <img src={restaurant.image} alt={restaurant.name} />
-        <h3>{restaurant.name}</h3>
-        <p>{restaurant.type}</p>
+        <img src={restaurant.image} alt={restaurant.businessname} />
+        <h3>{restaurant.businessname}</h3>
+        <p>{restaurant.restauranttype}</p>
         <p>Rating: {avgRating}</p>
       </Link>
-      <button
-        onClick={() =>
-          isFavorite
-            ? removeFavorite(restaurant.id)
-            : addFavorite(restaurant.id)
-        }
-      >
-        {isFavorite ? "💖" : "🤍"}
+      <button onClick={() => toggleFavorite(restaurant.id)}>
+        {isFavorite ? "❤️" : "🤍"}
       </button>
     </div>
   );

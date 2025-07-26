@@ -69,7 +69,15 @@
       "slug": "sugarbee-kitchen",
       "email": "sugarbee-kitchen@gmail.com",
       "id": "5f5eccf3e923d0aca3e7d418",
-      "reviewsList": []
+      "reviewsList": [
+        {
+          "id": 0,
+          "author": "hjghj",
+          "comment": "hvhb ",
+          "stars": 5
+        }
+      ],
+      "description": "No description available"
     },
     {
       "reviews": 0,

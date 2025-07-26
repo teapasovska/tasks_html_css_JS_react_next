@@ -1,22 +1,116 @@
-import React from "react";
+import React, { useState } from "react";
 import { useParams } from "react-router-dom";
 import { useRestaurantContext } from "../context/RestaurantContext";
 
 const RestaurantDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const { restaurants } = useRestaurantContext();
-  const restaurant = restaurants.find((r) => r.id === Number(id));
+
+  // Move hooks before any return
+  const [author, setAuthor] = useState("");
+  const [comment, setComment] = useState("");
+  const [stars, setStars] = useState(5);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState("");
+
+  const restaurant = restaurants.find((r) => r.id === id);
   if (!restaurant) return <div>Not found</div>;
-  // Reviews and review form will be added here
+
+  // Calculate average rating
+  const avgRating = restaurant.reviewsList.length
+    ? (
+        restaurant.reviewsList.reduce((sum, r) => sum + r.stars, 0) /
+        restaurant.reviewsList.length
+      ).toFixed(1)
+    : "N/A";
+
+  // Add review handler
+  const handleAddReview = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSubmitting(true);
+    setError("");
+    const newReview = {
+      id: restaurant.reviewsList.length,
+      author,
+      comment,
+      stars,
+    };
+    const updatedRestaurant = {
+      ...restaurant,
+      reviewsList: [...restaurant.reviewsList, newReview],
+    };
+    try {
+      await fetch(`http://localhost:3001/restaurants/${restaurant.id}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(updatedRestaurant),
+      });
+      window.location.reload();
+    } catch (err) {
+      setError("Failed to add review.");
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
   return (
     <div>
-      <h2>{restaurant.name}</h2>
-      <img src={restaurant.image} alt={restaurant.name} />
+      <h2>{restaurant.businessname}</h2>
+      <img src={restaurant.image} alt={restaurant.businessname} />
       <p>{restaurant.description}</p>
-      <p>Location: {restaurant.location}</p>
-      <p>Type: {restaurant.type}</p>
-      <p>Reviews: {restaurant.reviews.length}</p>
-      {/* Reviews section and form will go here */}
+      <p>Location: {restaurant.address}</p>
+      <p>Type: {restaurant.restauranttype}</p>
+      <p>Reviews: {restaurant.reviewsList.length}</p>
+      <p>Rating: {avgRating}</p>
+      <div className="reviews-section">
+        <h3 className="reviews-title">Reviews</h3>
+        {restaurant.reviewsList.length === 0 ? (
+          <p>No reviews yet.</p>
+        ) : (
+          restaurant.reviewsList.map((review) => (
+            <div key={review.id} className="review-card">
+              <strong>{review.author}</strong>: <span>{review.comment}</span> (
+              {review.stars}★)
+            </div>
+          ))
+        )}
+      </div>
+      <div className="review-form-section">
+        <h4 className="review-form-title">Add a Review</h4>
+        <form className="review-form" onSubmit={handleAddReview}>
+          <label>
+            Name:
+            <input
+              value={author}
+              onChange={(e) => setAuthor(e.target.value)}
+              required
+            />
+          </label>
+          <label>
+            Comment:
+            <textarea
+              value={comment}
+              onChange={(e) => setComment(e.target.value)}
+              required
+            />
+          </label>
+          <label>
+            Stars:
+            <input
+              type="number"
+              min={1}
+              max={5}
+              value={stars}
+              onChange={(e) => setStars(Number(e.target.value))}
+              required
+            />
+          </label>
+          <button type="submit" disabled={submitting}>
+            Submit
+          </button>
+          {error && <p style={{ color: "red" }}>{error}</p>}
+        </form>
+      </div>
     </div>
   );
 };

@@ -7,7 +7,7 @@ const CuisineDetail: React.FC = () => {
   const { type } = useParams<{ type: string }>();
   const { restaurants, loading } = useRestaurantContext();
   if (loading) return <div>Loading...</div>;
-  const filtered = restaurants.filter((r) => r.type === type);
+  const filtered = restaurants.filter((r) => r.restauranttype === type);
   return (
     <div className="cuisine-detail">
       <h2>{type} Restaurants</h2>
