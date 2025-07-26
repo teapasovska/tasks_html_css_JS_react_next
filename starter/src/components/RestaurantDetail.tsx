@@ -6,7 +6,6 @@ const RestaurantDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const { restaurants, setRestaurants } = useRestaurantContext();
 
-  // Move hooks before any return
   const [author, setAuthor] = useState("");
   const [comment, setComment] = useState("");
   const [stars, setStars] = useState(5);
@@ -16,7 +15,6 @@ const RestaurantDetail: React.FC = () => {
   const restaurant = restaurants.find((r) => r.id === id);
   if (!restaurant) return <div>Not found</div>;
 
-  // Calculate average rating
   const avgRating = restaurant.reviewsList.length
     ? (
         restaurant.reviewsList.reduce((sum, r) => sum + r.stars, 0) /
@@ -24,7 +22,6 @@ const RestaurantDetail: React.FC = () => {
       ).toFixed(1)
     : "N/A";
 
-  // Add review handler
   const handleAddReview = async (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitting(true);
@@ -45,7 +42,7 @@ const RestaurantDetail: React.FC = () => {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(updatedRestaurant),
       });
-      // Update context state instead of reloading
+
       setRestaurants((prev) =>
         prev.map((r) => (r.id === restaurant.id ? updatedRestaurant : r))
       );
